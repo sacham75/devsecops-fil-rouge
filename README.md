@@ -50,9 +50,9 @@ Cantine est une petite API Flask qui sert les menus d'une cantine scolaire. Elle
 - [TP 3 · Les dépendances et la priorisation (séance 2, 18 min)](#tp-3--les-dépendances-et-la-priorisation-séance-2-18-min)
 - [TP 4 · Durcir le pipeline (séance 3, 38 min)](#tp-4--durcir-le-pipeline-séance-3-38-min)
 - [TP 5 · Durcir l'image, SBOM et signature (séance 4, 48 min)](#tp-5--durcir-limage-sbom-et-signature-séance-4-48-min)
-- [Atelier · Partie attaque (séance 5, 50 min, en équipes de 3 ou 4)](#atelier--partie-attaque-séance-5-50-min-en-équipes-de-3-ou-4)
+- [Atelier · Partie attaque (séance 5, 45 min, en équipes de 3 ou 4)](#atelier--partie-attaque-séance-5-45-min-en-équipes-de-3-ou-4)
 - [Atelier · Partie défense (séance 6, 60 min, mêmes équipes)](#atelier--partie-défense-séance-6-60-min-mêmes-équipes)
-- [TP 6 · Le cluster dit non (séance 7, 40 min)](#tp-6--le-cluster-dit-non-séance-7-40-min)
+- [TP 6 · Le cluster dit non (séance 7, 35 min)](#tp-6--le-cluster-dit-non-séance-7-35-min)
 - [Dépannage](#dépannage)
 
 ---
@@ -250,7 +250,7 @@ Aide pour épingler : la page de chaque action sur GitHub donne le SHA du commit
 
 ---
 
-## Atelier · Partie attaque (séance 5, 50 min, en équipes de 3 ou 4)
+## Atelier · Partie attaque (séance 5, 45 min, en équipes de 3 ou 4)
 
 Vous êtes l'équipe sécurité appelée en renfort sur le projet Cantine.
 
@@ -267,7 +267,7 @@ Vous êtes l'équipe sécurité appelée en renfort sur le projet Cantine.
 3. Reconstituez **le scénario d'attaque** le plus grave : par quelle porte entre l'attaquant, comment il passe de l'application au compte cloud, ce qu'il peut voler.
 4. Remplissez le rapport (modèle ci-dessous) avec au moins 8 constats.
 
-### Mission 2 · Relire une pull request (20 min)
+### Mission 2 · Relire une pull request (15 min)
 
 5. Un contributeur propose la PR « Mise à jour des dépendances et nettoyage du CI » (branche `pr-malveillante`). **Ne lancez rien, n'installez rien, ne construisez rien** (ni `pip install`, ni `docker build`) : relisez seulement le diff, avec **trois points** (seuls les changements de la PR apparaissent, pas vos propres corrections) :
    ```bash
@@ -318,9 +318,9 @@ Rendu de l'équipe (si demandé par le formateur) : le rapport d'audit avec sa c
 
 ---
 
-## TP 6 · Le cluster dit non (séance 7, 40 min)
+## TP 6 · Le cluster dit non (séance 7, 35 min)
 
-### Partie 1 · Pod Security Standards (15 min)
+### Partie 1 · Pod Security Standards (12 min)
 
 1. Créez un cluster local et un namespace protégé :
    ```bash
@@ -346,7 +346,7 @@ Rendu de l'équipe (si demandé par le formateur) : le rapport d'audit avec sa c
    kubectl create secret generic cantine-secrets -n cantine --from-literal=PAYMENT_API_KEY=valeur-de-test
    ```
 
-### Partie 2 · Refuser les images non signées (25 min)
+### Partie 2 · Refuser les images non signées (23 min)
 
 4. Installez Kyverno 1.20.0 avec Helm (chart en version figée 3.10.0) :
    ```bash
